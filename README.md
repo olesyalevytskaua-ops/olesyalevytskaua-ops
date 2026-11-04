@@ -23,8 +23,8 @@ Design in Figma → build it in code with Claude Code → find out what Figma di
 Figma · Claude Code · React · Vite · Next.js · HTML/CSS/JS · Design tokens · Design systems · UX research · Excessive Attention to Detail™
 
 ### ⚡ Fun facts
-🏃‍♀️ I debug best while running: my legs move, the solution arrives
-💜 Every app deserves a soul, a colour palette and rounded corners
-☕ Powered by coffee and "what if we just made it prettier?"
+- 🏃‍♀️ I debug best while running: my legs move, the solution arrives
+- 💜 Every app deserves a soul, a colour palette and rounded corners
+- ☕ Powered by coffee and "what if we just made it prettier?"
 
 [LinkedIn](https://www.linkedin.com/in/olesya-levytska-321363193) · [Portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/)
