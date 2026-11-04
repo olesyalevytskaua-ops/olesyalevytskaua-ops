@@ -12,10 +12,8 @@ const olesya = {
 ```
 
 ### 🚀 What I ship
-- **VesselHaven** (private, client work): took a codebase with [N] hardcoded styles down to **0**;
-  design system in code: 65 components, 287 tokens, 2 themes, tokens mapped 1:1 to Figma variables;
-  29 prototype pages shipped into the product repo in 9 weeks
-- **[Midlife Crisis Quiz](live-link)**: React + Vite, 17 archetypes, branching logic, shareable result cards
+- **VesselHaven** (private, client work): coded design system of 65 components and 287 tokens (2 themes, mapped 1:1 to Figma variables); migrated 51 files to tokens and eliminated hardcoded colours (283 → 0); 29 prototypes shipped into the product repo
+- **[Midlife Crisis Quiz](live-link)**: React + Vite, 17 archetypes, branching logic, created consistent images, shareable result cards
 - **[Portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/)**: designed and built from scratch
 
 ### 🎨 How I work
