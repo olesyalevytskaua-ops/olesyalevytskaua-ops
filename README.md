@@ -4,8 +4,9 @@ Designer who learned to code so the developers would stop saying "that's impossi
 ```js
 const olesya = {
   role: "Senior Product Designer × Design Engineer",
-  location: "Ukraine 🇺🇦 → open to UK & remote",
-  currentlyBuilding: "wellness apps that don't look like hospital software",
+  location: ["Spalding, England 🇬🇧", "Ukraine 🇺🇦"],
+  openTo: "UK · remote · international",
+  currentlyBuilding: ["Pockette", "Misemio"],
   designPhilosophy: "if it's not beautiful, it's a bug",
   superpower: "spotting a 1px misalignment from across the room"
 };
@@ -13,14 +14,16 @@ const olesya = {
 
 ### 🚀 What I ship
 - **VesselHaven** (private, client work): coded design system of 65 components and 287 tokens (2 themes, mapped 1:1 to Figma variables); migrated 51 files to tokens and eliminated hardcoded colours (283 → 0); 29 prototypes shipped into the product repo
-- **[Midlife Crisis Quiz](live-link)**: React + Vite, 17 archetypes, branching logic, created consistent images, shareable result cards
+- **[Pockette](https://olesyalevytskaua-ops.github.io/pockette/)**: offline PWA wallet for loyalty cards and promo codes. React + TypeScript + Vite, on-device barcode/QR scanning, EN/UA, light/dark, Playwright-tested
+- **[Misemio](https://github.com/olesyalevytskaua-ops/misemio)** (in development): recipe app built on its own design system v1.0. Two-layer tokens, 24+ components, a live `/ds` page that audits the code for raw values, AAA body contrast in both themes · [Case study](https://github.com/olesyalevytskaua-ops/misemio/blob/main/docs/CASE-STUDY.md)
+- **[Midlife Crisis Quiz](https://olesyalevytskaua-ops.github.io/midlife-crisis-quiz/)**: React + Vite, 17 archetypes, branching logic, consistent generated images, shareable result cards
 - **[Portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/)**: designed and built from scratch
 
 ### 🎨 How I work
 Design in Figma → build it in code with Claude Code → find out what Figma didn't tell me → fix the system, not the screen.
 
 ### 🛠️ Toolbox
-Figma · Claude Code · React · Vite · Next.js · HTML/CSS/JS · Design tokens · Design systems · UX research · Excessive Attention to Detail™
+Figma · Claude Code · React · TypeScript · Vite · Next.js · HTML/CSS/JS · PWA · Playwright · Design tokens · Design systems · UX research · Excessive Attention to Detail™
 
 ### ⚡ Fun facts
 - 🏃‍♀️ I debug best while running: my legs move, the solution arrives
