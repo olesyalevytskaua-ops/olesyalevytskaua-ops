@@ -7,7 +7,7 @@ const olesya = {
   location: ["Spalding, England 🇬🇧", "Ukraine 🇺🇦"],
   openTo: "UK · remote · international",
   currentlyBuilding: ["Pockette", "Misemio"],
-  designPhilosophy: "if it's not beautiful, it's a bug",
+  designPhilosophy: "beauty is a bonus, usability is the baseline",
   superpower: "spotting a 1px misalignment from across the room"
 };
 ```
