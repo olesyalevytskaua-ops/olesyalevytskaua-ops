@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Olesya
 Senior Product & UX/UI Designer who learned to code so the developers would stop saying "that's impossible".
 
-**🌐 Portfolio, case studies and CV: [olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/)**
+**🌐 Portfolio, case studies and CV: [olesyalevytska.com](https://olesyalevytska.com/)**
 
 ```js
 const olesya = {
@@ -19,7 +19,7 @@ const olesya = {
 - **[Pockette](https://olesyalevytskaua-ops.github.io/pockette/)**: offline PWA wallet for loyalty cards and promo codes. React + TypeScript + Vite, on-device barcode/QR scanning, EN/UA, light/dark, Playwright-tested
 - **[Misemio](https://github.com/olesyalevytskaua-ops/misemio)** (in development): recipe app built on its own design system v1.0. Two-layer tokens, 24+ components, a live `/ds` page that audits the code for raw values, AAA body contrast in both themes · [Case study](https://github.com/olesyalevytskaua-ops/misemio/blob/main/docs/CASE-STUDY.md)
 - **[Midlife Crisis Quiz](https://olesyalevytskaua-ops.github.io/midlife-crisis-quiz/)**: React + Vite, 17 archetypes, branching logic, consistent generated images, shareable result cards
-- **[Portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/)**: designed and built from scratch
+- **[Portfolio](https://olesyalevytska.com/)**: designed and built from scratch
 
 ### 🎨 How I work
 Design in Figma → build it in code with Claude Code → find out what Figma didn't tell me → fix the system, not the screen.
@@ -32,4 +32,4 @@ Figma · Claude Code · React · TypeScript · Vite · Next.js · HTML/CSS/JS ·
 - 💜 Every app deserves a soul, a colour palette and rounded corners
 - ☕ Powered by coffee and "what if we just made it prettier?"
 
-[Portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/) · [Case studies](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/work.html) · [CV](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/cv.html) · [LinkedIn](https://www.linkedin.com/in/olesya-levytska-321363193)
+[Portfolio](https://olesyalevytska.com/) · [Case studies](https://olesyalevytska.com/work.html) · [CV](https://olesyalevytska.com/cv.html) · [LinkedIn](https://www.linkedin.com/in/olesya-levytska-321363193)
