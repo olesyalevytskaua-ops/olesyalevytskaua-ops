@@ -23,7 +23,7 @@ const olesya = {
 - **[Portfolio](https://olesyalevytska.com/)**: designed and built from scratch
 
 ### 🎨 How I work
-Design in Figma → build it in code with Claude Code → find out what Figma didn't tell me → fix the system, not the screen.
+Design in Figma or Claude → build it in code with Claude Code → find out what Figma didn't tell me → fix the system, not the screen.
 
 ### 🛠️ Toolbox
 Figma · Claude Code · React · TypeScript · Vite · Next.js · HTML/CSS/JS · PWA · Playwright · Design tokens · Design systems · UX research · Excessive Attention to Detail™
